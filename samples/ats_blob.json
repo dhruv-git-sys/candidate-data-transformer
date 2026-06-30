@@ -1,0 +1,46 @@
+{
+  "candidates": [
+    {
+      "candidateRef": "EF-2026-001",
+      "candidate_name": "Dhruv A.",
+      "contact": {
+        "emails": ["dhruvagrawal963@gmail.com", "dhruv.alt@example.com"],
+        "mobile": "+1 415 555 0198"
+      },
+      "address": {
+        "city": "San Francisco",
+        "state": "California",
+        "country": "United States"
+      },
+      "role_current": "Backend Engineering Intern",
+      "exp_years": 1.5,
+      "skill_set": ["Python3", "TypeScript", "Graph QL", "Postgres", "Docker"],
+      "links": ["https://github.com/dhruvagrawal963", "https://dhruvagrawal.dev"],
+      "employment_history": [
+        {
+          "company": "SignalWorks",
+          "title": "Backend Engineering Intern",
+          "start": "2026-01",
+          "end": "Present",
+          "summary": "Built ingestion jobs and candidate matching services."
+        },
+        {
+          "company": "Campus Labs",
+          "title": "Software Developer",
+          "start": "2025-05",
+          "end": "2025-12",
+          "summary": "Created dashboards and data validation tools."
+        }
+      ],
+      "schools": [
+        {
+          "school": "University of California, Berkeley",
+          "degree": "BS",
+          "major": "Computer Science",
+          "graduationYear": 2027
+        }
+      ]
+    }
+  ]
+}
+

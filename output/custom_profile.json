@@ -1,0 +1,23 @@
+{
+  "full_name": "Dhruv Agrawal",
+  "primary_email": "dhruvagrawal963@gmail.com",
+  "phone": "+14155550198",
+  "city": "San Francisco",
+  "country": "US",
+  "headline": "Backend Engineering Intern",
+  "skills": [
+    "Python",
+    "GraphQL",
+    "Machine Learning",
+    "React",
+    "Docker",
+    "PostgreSQL",
+    "TypeScript",
+    "SQL",
+    "JavaScript",
+    "Node.js"
+  ],
+  "linkedin": "https://www.linkedin.com/in/dhruv-agrawal",
+  "github": "https://github.com/dhruvagrawal963",
+  "overall_confidence": 0.877
+}

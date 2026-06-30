@@ -1,0 +1,13 @@
+[project]
+name = "eightfold-transformer"
+version = "0.1.0"
+description = "Multi-source candidate data transformer for the Eightfold internship assignment"
+requires-python = ">=3.10"
+authors = [{ name = "Dhruv Agrawal", email = "dhruvagrawal963@gmail.com" }]
+
+[project.scripts]
+eightfold-transformer = "eightfold_transformer.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+

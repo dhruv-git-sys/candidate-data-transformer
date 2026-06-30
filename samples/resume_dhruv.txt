@@ -1,0 +1,15 @@
+Dhruv Agrawal
+dhruvagrawal963@gmail.com | +1-415-555-0198
+https://www.linkedin.com/in/dhruv-agrawal | https://github.com/dhruvagrawal963 | https://dhruvagrawal.dev
+Location: San Francisco, California, United States
+Headline: Software engineer building reliable data transformation systems
+
+Skills:
+Python, TypeScript, React, Node.js, SQL, PostgreSQL, GraphQL, Docker, Machine Learning
+
+Experience:
+Backend Engineering Intern at SignalWorks, 2026-01 to Present
+Software Developer at Campus Labs, 2025-05 to 2025-12
+
+Education: University of California, Berkeley, BS Computer Science, 2027
+

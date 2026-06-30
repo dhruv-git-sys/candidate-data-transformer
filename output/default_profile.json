@@ -1,0 +1,385 @@
+{
+  "candidate_id": "EF-2026-001",
+  "full_name": "Dhruv Agrawal",
+  "emails": [
+    "dhruvagrawal963@gmail.com",
+    "dhruv.alt@example.com"
+  ],
+  "phones": [
+    "+14155550198"
+  ],
+  "location": {
+    "city": "San Francisco",
+    "region": "California",
+    "country": "US"
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/dhruv-agrawal",
+    "github": "https://github.com/dhruvagrawal963",
+    "portfolio": null,
+    "other": [
+      "https://dhruvagrawal.dev"
+    ]
+  },
+  "headline": "Backend Engineering Intern",
+  "years_experience": 1.5,
+  "skills": [
+    {
+      "name": "Python",
+      "confidence": 0.986,
+      "sources": [
+        "ats_json:ats_blob.json:record1",
+        "notes:recruiter_notes.txt",
+        "recruiter_csv:recruiter_export.csv:row1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "GraphQL",
+      "confidence": 0.958,
+      "sources": [
+        "ats_json:ats_blob.json:record1",
+        "notes:recruiter_notes.txt",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "confidence": 0.938,
+      "sources": [
+        "notes:recruiter_notes.txt",
+        "recruiter_csv:recruiter_export.csv:row1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "React",
+      "confidence": 0.938,
+      "sources": [
+        "notes:recruiter_notes.txt",
+        "recruiter_csv:recruiter_export.csv:row1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "Docker",
+      "confidence": 0.917,
+      "sources": [
+        "ats_json:ats_blob.json:record1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "PostgreSQL",
+      "confidence": 0.917,
+      "sources": [
+        "ats_json:ats_blob.json:record1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "TypeScript",
+      "confidence": 0.917,
+      "sources": [
+        "ats_json:ats_blob.json:record1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "SQL",
+      "confidence": 0.879,
+      "sources": [
+        "recruiter_csv:recruiter_export.csv:row1",
+        "resume:resume_dhruv.txt"
+      ]
+    },
+    {
+      "name": "JavaScript",
+      "confidence": 0.83,
+      "sources": [
+        "notes:recruiter_notes.txt",
+        "recruiter_csv:recruiter_export.csv:row1"
+      ]
+    },
+    {
+      "name": "Node.js",
+      "confidence": 0.638,
+      "sources": [
+        "resume:resume_dhruv.txt"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Campus Labs",
+      "title": "Software Developer",
+      "start": "2025-05",
+      "end": "2025-12",
+      "summary": "Software Developer at Campus Labs, 2025-05 to 2025-12"
+    },
+    {
+      "company": "SignalWorks",
+      "title": "Backend Engineering Intern",
+      "start": "2026-01",
+      "end": null,
+      "summary": "Backend Engineering Intern at SignalWorks, 2026-01 to Present"
+    }
+  ],
+  "education": [
+    {
+      "institution": "University of California, Berkeley",
+      "degree": "BS Computer Science",
+      "field": "Computer Science",
+      "end_year": 2027
+    }
+  ],
+  "provenance": [
+    {
+      "field": "candidate_id",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.855
+    },
+    {
+      "field": "full_name",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.858
+    },
+    {
+      "field": "headline",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.714
+    },
+    {
+      "field": "years_experience",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.752
+    },
+    {
+      "field": "emails",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.999
+    },
+    {
+      "field": "emails",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.893
+    },
+    {
+      "field": "phones",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.996
+    },
+    {
+      "field": "location.city",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.752
+    },
+    {
+      "field": "location.region",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.752
+    },
+    {
+      "field": "location.country",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.752
+    },
+    {
+      "field": "links.linkedin",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.738
+    },
+    {
+      "field": "links.github",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.79
+    },
+    {
+      "field": "links.other",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.79
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.666
+    },
+    {
+      "field": "skills",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "skills",
+      "source": "notes:recruiter_notes.txt",
+      "method": "skills_section",
+      "confidence": 0.49
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.666
+    },
+    {
+      "field": "skills",
+      "source": "notes:recruiter_notes.txt",
+      "method": "skills_section",
+      "confidence": 0.49
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.666
+    },
+    {
+      "field": "skills",
+      "source": "notes:recruiter_notes.txt",
+      "method": "skills_section",
+      "confidence": 0.49
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.666
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_column",
+      "confidence": 0.666
+    },
+    {
+      "field": "skills",
+      "source": "notes:recruiter_notes.txt",
+      "method": "skills_section",
+      "confidence": 0.49
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "skills",
+      "source": "notes:recruiter_notes.txt",
+      "method": "skills_section",
+      "confidence": 0.49
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "skills",
+      "source": "resume:resume_dhruv.txt",
+      "method": "skills_section",
+      "confidence": 0.638
+    },
+    {
+      "field": "experience",
+      "source": "recruiter_csv:recruiter_export.csv:row1",
+      "method": "csv_current_role",
+      "confidence": 0.612
+    },
+    {
+      "field": "experience",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "experience",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.771
+    },
+    {
+      "field": "education",
+      "source": "ats_json:ats_blob.json:record1",
+      "method": "json_alias",
+      "confidence": 0.733
+    }
+  ],
+  "overall_confidence": 0.877
+}

@@ -1,0 +1,10 @@
+Candidate: Dhruv Agrawal
+Email looked reliable: dhruvagrawal963@gmail.com
+Phone from voicemail: 415.555.0198
+Location: San Francisco, CA, US
+Headline: Full-stack engineer focused on data products
+Experience: about 2 years across internships and campus projects.
+Skills: python, javascript, react.js, machine learning, graphql
+Links: https://github.com/dhruvagrawal963
+Note: Strong ownership on messy data cleaning; explainable confidence model would be a good project fit.
+
